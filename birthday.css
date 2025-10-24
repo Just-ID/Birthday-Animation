@@ -1,0 +1,58 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0e68c;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #ff6347;
+    font-size: 3em;
+}
+
+.balloons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.balloon {
+    width: 50px;
+    height: 80px;
+    background-color: #ff4500;
+    border-radius: 25px;
+    position: relative;
+    margin: 0 10px;
+    animation: float 3s infinite;
+}
+
+#balloon1 {
+    background-color: #ff4500;
+}
+
+#balloon2 {
+    background-color: #32cd32;
+}
+
+#balloon3 {
+    background-color: #1e90ff;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
